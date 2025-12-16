@@ -1,0 +1,30 @@
+
+/src
+│
+├── main.c        — Program entry point; menus; routing; startup/shutdown; calls all modules
+├── auth.c        — User registration, login, password reset, password hashing, user file I/O
+├── auth.h        — Declarations for all authentication-related functions and User struct
+├── medicine.c    — Add/update/delete/search medicines; billing; alerts; expiry; alternatives
+├── medicine.h    — Declarations for medicine functions, enums, constants, Medicine struct
+├── utils.c       — Safe input handling, password masking, integer/float prompts, helper tools
+├── utils.h       — Declarations for all utility/helper functions
+├── storage.c     — Saving/loading medicines; dynamic array growth; ID tracking; inventory file I/O
+└── storage.h     — Declarations for storage functions and global inventory variables
+
+
+PIAL - main.c,auth.h, auth.c, 
+MARUF -storage.h, storage.c
+FERDOUS - medicine.h, medicine.c
+NASIF - utils.h, utils.c
+
+
+Compile Command
+🔹 Windows (MinGW / GCC)
+gcc main.c auth.c medicine.c utils.c -o pharmatrack
+
+🔹 Linux / macOS
+gcc main.c auth.c medicine.c utils.c -o pharmatrack
+
+Run:
+
+./pharmatrack
